@@ -1,0 +1,170 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:"Noto Sans", sans-serif ;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    height: 140px;
+}
+nav section{
+    display: flex;
+    gap: 50%;
+    align-items: center;
+    width: 80%;
+}
+nav div img{
+    height: 80px;
+}
+nav ol{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    width: 650px;
+    font-size: 20px;
+}
+nav ol li:hover{
+    color: lightgrey;
+    cursor: pointer;
+}
+main{
+    height: 500px;
+    background-image: url('./assets/66e1052cdca1e68cc52d070e8c9631aa_1736774712641.png');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+main div h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 600;
+}
+main form{
+    height: 250px;
+    position: relative;
+}
+main input{
+    height: 70px;
+    width: 610px;
+    border-radius: 10px;
+    border: 1px solid;
+}
+main input::placeholder{
+    font-size: 20px;
+    text-indent: 8%;
+}
+main button{
+    height: 70px;
+    width: 610px;
+    border-radius: 10px;
+    background-color: rgb(255, 202,32);
+    font-size: 30px;
+    font-weight: 600;
+    border: none;
+}
+#location{
+    position: absolute;
+    left: 3%;
+    font-size: 25px;
+    top: 8%;
+}
+#dot{
+    position: absolute;
+    /* height: 15px; */
+    left: 2%;
+    font-size: 23px;
+    top: 43%;
+}
+#sec1{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec1 aside{
+    width: 80%;
+    height: 500px;
+
+}
+#sec1 h1{
+    font-size: 50px;
+}
+#sec1 h1 font{
+    padding-bottom: 10px;
+    border-bottom: 3px solid;
+    border-bottom-color: rgb(255,202, 32);
+}
+#sec1 article{
+    height: 400px;
+
+}
+#sec1 article img{
+    width: 150px;
+    height: 120px;
+
+}
+#sec11{
+    height: 200px;
+    display: flex;
+    gap: 15%;
+}
+#sec11+section{
+
+    height: 200px;
+    display: flex;
+    gap: 15%;
+}
+#sec1 figcaption{
+    font-size: 20px;
+    font-weight: 550;
+    text-indent: 10px;
+    line-height: 50px;
+
+}
+#sec2{
+    height: 1400px;
+    background-color: rgb(246, 247, 249);
+}
+#sec2 section{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+#sec2 aside,#sec21{
+    height: 450px;
+    width: 75%;
+    display: flex;
+    gap: 1%;
+
+}
+#sec2 img{
+    width: 500px;
+    height: 500px;
+
+}
+#sec2 h1{
+    font-size: 45px;
+    line-height: 40px;
+
+}
+#sec2 div{
+    width: 80%;
+
+}
+#sec2 button{
+    height: 70px;
+    width: 300px;
+    border-radius: 40px;
+    font-size: 30px;
+    background-color: black;
+    color: white;
+}
+#sec2 font{
+    padding-bottom: 10px;
+    border-bottom: 3px solid;
+    border-bottom-color: rgb(255, 202,32);
+}

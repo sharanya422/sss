@@ -1,0 +1,364 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif !important;
+}
+nav{
+    /* border: 2px solid red; */
+    height: 135px;
+    display: flex;
+    justify-content: center;
+}   
+nav section{
+    /* border: 2px solid; */
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+}
+nav div img{
+    height: 100px;
+}
+nav div{
+    /* border: 2px solid; */
+    width: 320px;
+}
+nav ol {
+     /* border: 2px solid; */
+      display: flex;
+      justify-content: flex-end;
+       align-items: center; 
+      gap: 50px;
+      font-size: larger;
+      width: 600px;
+}
+nav ol li{
+    list-style: none;
+}
+nav ol li:hover{
+    cursor: pointer;
+    color: rgb(103, 90, 90);
+}
+aside{
+    background-image: url('./assets/66e1052cdca1e68cc52d070e8c9631aa_1736774712641.png');
+    /* border: 2px solid; */
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+aside div{
+    /* border: 2px solid red; */
+}
+aside h1{
+    text-align: center;
+    font-weight:600;
+    font-size: 50px;
+}
+aside div input{
+     height: 70px;
+     width: 100%;
+     border-radius: 10px;
+     border: 0.5px solid;
+     border-color: rgb(122, 112, 112);
+}
+aside div input::placeholder{
+    text-indent: 10%;
+    font-size: 20px;
+}
+aside div input:last-child{
+    font-size: 30px;
+    font-weight: 600;
+    background-color: rgb(255,202,32);
+   border: none;
+}
+aside div input:last-child:hover{
+    cursor: pointer;
+}
+aside form{
+    position: relative;
+}
+#ocationIcon{
+   position: absolute;
+   top: 25px;
+   left: 4%;
+}
+header{
+    /* border: 2px solid #e3e309; */
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+header div{
+    /* border: 2px solid crimson; */
+    width: 75%;
+}
+header div h1{
+    font-size: 50px;
+}
+header div div{
+    border: 2px solid rgb(255,202,32);
+    width: 7%;
+  
+}
+header div section{
+    display: flex;
+    justify-content: space-between;
+    gap: 5%;
+}
+header div img{
+    height: 120px;
+}
+header aside{
+    height: 200px;
+    display: flex;
+    justify-content: start;
+    gap: 13.5%;
+    background-image: none;
+    border: none;
+}
+header div figcaption{
+    font-size: 25px;
+    font-weight: 500;
+    text-indent: 20px;
+}
+main{
+    /* border: 2px solid blue; */
+    height: 1310px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(246, 247, 249);
+
+}
+main article{
+    /* border: 2px solid red; */
+    height: 1300px;
+    width: 73%;
+}
+#maind1{
+    /* border: 2px solid green; */
+    height: 630px;
+    display: flex;
+}
+#mains1{
+    /* border: 2px solid yellow; */
+    width: 61%;
+}
+#mains1 h1{
+    font-size: 50px;
+}
+#mains1 p{
+    font-size: 30px;
+    line-height:43px;
+}
+#mains1 font{
+    border-bottom: 4px solid rgb(255,202,32);
+    padding: 5px;
+}
+#mains1 button{
+    /* border: 2px solid; */
+    font-size: 30px;
+    background-color: black;
+    color: #fff;
+    padding: 14px;
+    border-radius: 35px;
+}
+#mains2 img{
+    height:500px;
+}
+#mains3 img{
+    height:500px;
+}
+#maind2{
+display: flex;
+gap: 4%;
+}
+#mains4 h1{
+    font-size: 50px;
+}
+#mains4 font{
+    border-bottom: 4px solid rgb(255,202,32);
+    padding: 5px;
+}
+#mains4 p{
+    font-size: 30px;
+    line-height:43px;
+}
+#mains4 button{
+    /* border: 2px solid; */
+    font-size: 30px;
+    background-color: black;
+    color: #fff;
+    padding: 14px;
+    border-radius: 35px;
+}
+#mains3{
+    /* border: 2px solid yellow; */
+    width: 44%;
+}
+#sec1{
+    /* border: 2px solid; */
+    height: 470px;
+    display: flex;
+    justify-content: center;
+}
+#sec1 div:first-of-type{
+    /* border: 2px solid; */
+    width: 75%;
+    display: flex;
+}
+#sec1 div section:first-of-type{
+    padding-top: 40px;
+}
+#sec1 img{
+    height: 450px;
+    width:530px;
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+#sec1 h1:first-of-type{
+    font-size: 48px;
+}
+#sec1 font{
+    border-bottom: 3px solid rgb(255,202,32);
+    padding-bottom: 2%;
+}
+#sec1 p{
+    font-size: 30px;
+    line-height:43px;
+}
+#sec1 section:first-of-type{
+      /* border: 2px solid; */
+      width: 60%;
+}
+#sec1 p:last-of-type{
+    color: rgb(30, 75, 130);
+    font-size: 34px;
+    font-weight: 600;
+    cursor: pointer;
+}
+#a1{
+    border: 2p solid;
+    background-color: black;
+    height: 375px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec2{
+    /* border: 2px solid red; */
+    width: 35%;
+    height: 100%;
+}
+#a1 img{
+    height: 80px;
+}
+#a1 div{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20%;
+}
+#a1 figcaption{
+    font-size: 27px;
+    font-weight: 400;
+    color: #fff;
+    padding-top: 3%;
+}
+#a1 h1{
+    font-size: 48px;
+    text-align: center;
+    color: white;
+}
+#a1 font{
+    border-bottom: 2px solid rgb(255,202,32) ;
+    padding-bottom: 2%;
+}
+#icons{
+    border: 2px solid rgb(187, 181, 181);
+    height: 150px;
+    width: 97.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: none;
+    border-right: none;
+}
+#icons img{
+    height: 120px;
+}
+#icons article{
+    display: flex;
+    justify-content: center;
+    gap: 8%;
+}
+#hr{
+    display: flex;
+    justify-content: center;
+}
+#lists{
+    /* border: 2px solid yellow; */
+    width: 96%;;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#lists img{
+    height: 80px;
+}
+#lists>div:first-child{
+    /* border: 2px solid red; */
+    width: 75%;
+    height:280px ;
+}
+#lists section{
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: space-between;
+    height: 173px;
+}
+
+#lists section ol li{
+    list-style: none;
+    font-size: 18px;
+}
+#lists section ol{
+    line-height:40px;
+}
+#lists section{
+    /* border: 2px solid; */
+    padding-left: 22px;
+}
+
+#lists div div:first-of-type{
+    /* border: 2px solid; */
+    width: 76%;
+    height: 80px;
+}
+footer{
+    width: 100%;
+    height: 52px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: grey;
+    text-indent: 20px;
+    border: 2px solid;
+}
+#location{
+    position: absolute;
+    left: 3%;
+    font-size: 25px;
+    top: 8%;
+}
+#dot{
+    position: absolute;
+    /* height: 15px; */
+    left: 2%;
+    font-size: 23px;
+    top: 43%;
+}
